@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">HoldingsApp</string>
+    <string name="holdings_title">Holdings</string>
+
+    <string name="net_qty_label">Net Qty:</string>
+    <string name="ltp_label">LTP:</string>
+    <string name="p_and_l_label">P&amp;L:</string>
+
+    <string name="current_value_label">Current value*</string>
+    <string name="total_investment_label">Total investment*</string>
+    <string name="todays_pnl_label">Today\'s Profit &amp; Loss*</string>
+    <string name="total_pnl_label">Profit &amp; Loss*</string>
+
+    <string name="error_generic">An error occurred while fetching data.</string>
+</resources>
